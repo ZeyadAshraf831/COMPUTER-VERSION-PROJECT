@@ -1,0 +1,5 @@
+* text=auto
+
+# Large dataset files -> Git LFS
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.mat filter=lfs diff=lfs merge=lfs -text
