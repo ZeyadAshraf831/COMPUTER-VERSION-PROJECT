@@ -101,7 +101,6 @@ selection.
 │   └── processed/             # train / val / test splits
 ├── docs/
 │   ├── assets/                # figures used in the report
-│   ├── build_documentation.py # regenerates the Word report
 │   └── Handwritten_Arabic_Indic_Digits_Documentation.docx
 ├── reports/                   # metrics, histories, confusion matrices
 ├── saved_models/              # trained checkpoints
@@ -171,13 +170,3 @@ Useful environment variables:
 | `APP_HOST` | `127.0.0.1` | Bind address (`0.0.0.0` for LAN) |
 | `APP_SHARE` | `0` | `1` creates a public HTTPS Gradio link |
 | `APP_INBROWSER` | `1` | `0` disables auto-opening the browser |
-
-## Regenerating the Word report
-
-```bash
-pip install python-docx matplotlib
-python docs/build_documentation.py
-```
-
-The script rebuilds the figures in `docs/assets/` and writes the Word document
-to `docs/Handwritten_Arabic_Indic_Digits_Documentation.docx`.
